@@ -84,7 +84,15 @@ const linkedInPosts = [
 const posts = [
   ...window.BLOGGER_POSTS.map((post) => ({ ...post, source: "Blogger" })),
   ...mediumPosts.map((post) => ({ ...post, source: "Medium" })),
-  ...linkedInPosts.map((post) => ({ ...post, source: "LinkedIn" }))
+  ...linkedInPosts.map((post) => ({ ...post, source: "LinkedIn" })),
+  {
+    date: "2025-05",
+    title: "Real-time Predictions of Maternity Episode Expenses Using Machine Learning",
+    url: "#maternity-cost-prediction",
+    source: "ISPOR",
+    topic: "Health & care delivery",
+    description: "Uses gradient-boosted trees to forecast remaining maternity costs at each gestational week."
+  }
 ].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 
 const search = document.querySelector("#archive-search");

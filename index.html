@@ -64,6 +64,11 @@
           <p>What changes because of a treatment, who responds to it, and what happens when an intervention moves several metrics at once?</p>
         </div>
         <div class="feature-grid causal-features">
+          <article class="card" id="ab-testing">
+            <p class="eyebrow">Building Ibotta · 2018</p>
+            <h3><a href="https://medium.com/building-ibotta/multiple-responses-in-a-b-testing-1f7db3346c66">Multiple Responses in A/B Testing</a></h3>
+            <p>Use past experiments to estimate how treatment effects on different metrics tend to move together. Those relationships form a Bayesian prior that can sharpen estimates in a new experiment.</p>
+          </article>
           <article class="card card-accent" id="mr-uplift">
             <p class="eyebrow">Open source · 2020</p>
             <h3><a href="https://medium.com/building-ibotta/the-mr-uplift-package-e9ac003ea493">MR-Uplift</a></h3>
@@ -73,18 +78,8 @@
               <li><a href="https://scweiss.blogspot.com/2020/06/the-mruplift-package-in-r-practitioners.html">Practitioner’s guide in R</a></li>
             </ul>
           </article>
-          <article class="card" id="causal-maternity-outreach">
-            <p class="eyebrow">AMIA 2026 · Maternity care outreach</p>
-            <h3>Personalizing maternity care messages</h3>
-            <p>In a retrospective study at Pomelo Care, we used language models to identify outreach strategies and doubly robust causal forests to estimate how their effects on patient messaging varied with patient context.</p>
-            <a class="secondary-link" href="#maternity-communication">Read the study in Health &amp; care delivery</a>
-          </article>
         </div>
         <ul class="feature-list">
-          <li id="ab-testing">
-            <a href="https://medium.com/building-ibotta/multiple-responses-in-a-b-testing-1f7db3346c66">Multiple Responses in A/B Testing</a>
-            <p>Use past experiments to estimate how treatment effects on different metrics tend to move together. Those relationships form a Bayesian prior that can sharpen estimates in a new experiment.</p>
-          </li>
           <li>
             <a href="https://medium.com/building-ibotta/erupt-expected-response-under-proposed-treatments-ff7dd45c84b4">ERUPT: Expected Response Under Proposed Treatments</a>
             <p>Estimate the outcome you’d expect if you deployed a proposed treatment assignment policy.</p>
@@ -109,9 +104,9 @@
       <div class="wrap">
         <div class="section-heading">
           <h2 id="health-title">Health &amp; care delivery</h2>
-          <p>Research at Pomelo Care on predicting maternal health risks and understanding how patients respond to outreach between visits.</p>
+          <p>Research at Pomelo Care on predicting maternal health risks, forecasting costs, and understanding how patients respond to outreach between visits.</p>
         </div>
-        <div class="feature-grid">
+        <div class="feature-grid health-grid">
           <article class="card health-study" id="maternal-risk">
             <p class="eyebrow">ISPOR 2026 · Maternal risk prediction</p>
             <h3>Contrastive Trajectory Distillation</h3>
@@ -148,6 +143,26 @@
             <p class="study-note">The lift comes from a retrospective proof of concept and awaits prospective validation.</p>
             <ul class="study-links">
               <li><a href="https://www.linkedin.com/posts/sam-weiss-aa746b40_communication-effectiveness-activity-7524180835340537856-2pOM">AMIA poster on LinkedIn</a></li>
+            </ul>
+          </article>
+          <article class="card health-study" id="maternity-cost-prediction">
+            <p class="eyebrow">ISPOR 2025 · Maternity cost forecasting</p>
+            <h3>Real-time predictions of maternity episode expenses</h3>
+            <p>We used gradient-boosted trees to estimate the remaining cost of a maternity episode at each gestational week. In a retrospective study of 822 completed pregnancies, the model explained more variation in log remaining costs in the third trimester than in the first.</p>
+            <dl class="study-results">
+              <div>
+                <dt>First trimester R²</dt>
+                <dd>0.23</dd>
+              </div>
+              <div>
+                <dt>Third trimester R²</dt>
+                <dd>0.53</dd>
+              </div>
+            </dl>
+            <p class="study-note">Trimester results from the poster.</p>
+            <ul class="study-links">
+              <li><a href="assets/real-time-maternity-cost-prediction.pdf">View poster (PDF)</a></li>
+              <li><a href="https://www.ispor.org/conferences-education/conferences/past-conferences/ispor-2025/program/program/presentation/ispor-2025/poster-session-1/real-time-predictions-of-maternity-episode-expenses-using-machine-learning">ISPOR abstract</a></li>
             </ul>
           </article>
         </div>
@@ -305,7 +320,7 @@
       <div class="wrap">
         <div class="section-heading">
           <h2 id="writing-title">Writing archive</h2>
-          <p>Browse posts from sweissblaug, Medium, and LinkedIn, including short notes, early drafts, and follow-ups.</p>
+          <p>Browse posts and research from sweissblaug, Medium, LinkedIn, and ISPOR.</p>
         </div>
         <div class="archive-controls" hidden>
           <label for="archive-search">Search posts
@@ -320,6 +335,7 @@
               <option value="Blogger">sweissblaug (Blogger)</option>
               <option value="Medium">Medium</option>
               <option value="LinkedIn">LinkedIn</option>
+              <option value="ISPOR">ISPOR</option>
             </select>
           </label>
         </div>
