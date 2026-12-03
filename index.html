@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09182e">
+  <meta name="description" content="Sam Weiss writes about causal inference, experimentation, machine learning, and independent data projects.">
+  <title>Sam Weiss | Data Science & Machine Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="wordmark" href="#top">Sam Weiss</a>
+    <nav aria-label="Main navigation">
+      <a href="#causal">Causal inference</a>
+      <a href="#ml">Machine learning</a>
+      <a href="#projects">Projects</a>
+      <a href="#history">Air war &amp; history</a>
+      <a href="#research">Research</a>
+      <a href="#writing">Archive</a>
+    </nav>
+    <a class="header-github" href="https://github.com/samcarlos">GitHub</a>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">Data science &amp; machine learning</p>
+          <h1 id="page-title">Sam Weiss</h1>
+          <p class="lede">I build models and design experiments to find out who benefits from an intervention, what it costs, and how past experiments can inform the next one.</p>
+          <p class="hero-secondary">I also build tools for car enthusiasts and use public data to explore elections, markets, and military history.</p>
+          <div class="actions">
+            <a class="button" href="#causal">Explore my work</a>
+            <a href="#writing">Writing archive</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/blue-ridges.jpg" alt="Layers of blue mountain ridges receding into haze" width="1024" height="768" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+    <aside class="highlights" aria-labelledby="highlights-title">
+      <div class="highlights-inner wrap">
+        <h2 id="highlights-title" class="eyebrow">Start here</h2>
+        <ul>
+          <li><a href="#ab-testing"><span>Experimentation</span>Multiple Responses in A/B Testing</a></li>
+          <li><a href="#will-it-go-for"><span>Personal project</span>Will It Go For?</a></li>
+          <li><a href="#election"><span>Independent research</span>Mueller report &amp; the 2016 election</a></li>
+          <li><a href="#history"><span>Military history</span>The air war over Europe</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section class="section" id="causal" aria-labelledby="causal-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="causal-title">Causal inference &amp; experimentation</h2>
+          <p>What changes because of a treatment, who responds to it, and what happens when an intervention moves several metrics at once?</p>
+        </div>
+        <div class="feature-grid causal-features">
+          <article class="card" id="ab-testing">
+            <p class="eyebrow">Building Ibotta · 2018</p>
+            <h3><a href="https://medium.com/building-ibotta/multiple-responses-in-a-b-testing-1f7db3346c66">Multiple Responses in A/B Testing</a></h3>
+            <p>Use past experiments to estimate how treatment effects on different metrics tend to move together. Those relationships form a Bayesian prior that can sharpen estimates in a new experiment.</p>
+          </article>
+          <article class="card card-accent" id="mr-uplift">
+            <p class="eyebrow">Open source · 2020</p>
+            <h3><a href="https://medium.com/building-ibotta/the-mr-uplift-package-e9ac003ea493">MR-Uplift</a></h3>
+            <p>A Python package for estimating how different treatments affect multiple outcomes. Use it to compare assignment policies and see the tradeoffs between outcomes such as revenue and cost.</p>
+            <ul class="related-links">
+              <li><a href="https://github.com/Ibotta/mr_uplift">Python package on GitHub</a></li>
+              <li><a href="https://scweiss.blogspot.com/2020/06/the-mruplift-package-in-r-practitioners.html">Practitioner’s guide in R</a></li>
+            </ul>
+          </article>
+        </div>
+        <ul class="feature-list">
+          <li>
+            <a href="https://medium.com/building-ibotta/erupt-expected-response-under-proposed-treatments-ff7dd45c84b4">ERUPT: Expected Response Under Proposed Treatments</a>
+            <p>Estimate the outcome you’d expect if you deployed a proposed treatment assignment policy.</p>
+          </li>
+          <li>
+            <a href="https://medium.com/building-ibotta/maximizing-the-erupt-metric-for-uplift-models-f8d7e57bfdf2">Maximizing the ERUPT Metric</a>
+            <p>Use ERUPT to guide the model’s training objective.</p>
+          </li>
+          <li>
+            <a href="https://medium.com/building-ibotta/estimating-and-visualizing-business-tradeoffs-in-uplift-models-80ff845a5698">Estimating and Visualizing Business Tradeoffs in Uplift Models</a>
+            <p>Show how the expected outcomes change as you vary the weight given to each metric.</p>
+          </li>
+          <li>
+            <a href="https://medium.com/building-ibotta/how-to-use-previous-model-deployments-to-build-a-better-causal-model-b1b3ad1b8671">How to Use Previous Model Deployments to Build (a Better) Causal Model</a>
+            <p>When experiments randomize rules that assign treatments, the resulting data can identify some treatment effects. Which effects you can estimate depends on which treatments each group could receive.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section wrap section-rule" id="ml" aria-labelledby="ml-title">
+      <div class="section-heading">
+        <h2 id="ml-title">Machine learning &amp; statistics</h2>
+        <p>Notes on labeling data, retrieving documents, and understanding what fitted models learn.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <h3><a href="https://medium.com/@samcarlos_14058/using-llms-to-automaticly-label-datasets-and-build-supervised-topic-models-41aee81f5b2b">Automating Dataset Labeling with LLMs</a></h3>
+          <p>Use a language model to label examples iteratively, then train a supervised topic model on those labels.</p>
+          <a class="secondary-link" href="https://github.com/samcarlos/LLMTopicLabeler">LLMTopicLabeler on GitHub</a>
+        </article>
+        <article class="card">
+          <h3><a href="https://medium.com/@samcarlos_14058/enhancing-diversity-in-rag-document-retrieval-using-projection-based-techniques-9fef5422e043">Enhancing Diversity in RAG Document Retrieval</a></h3>
+          <p>Use vector projections to reduce the redundancy of documents selected for a language model’s context.</p>
+        </article>
+      </div>
+      <ul class="feature-list">
+        <li><a href="https://scweiss.blogspot.com/2015/12/beyond-beta-relationships-between.html">Beyond Beta</a><p>Connects partial dependence, ICE plots, and predictive comparisons as ways to interpret a fitted model.</p></li>
+        <li><a href="https://scweiss.blogspot.com/2016/05/when-predictions-are-more-accurate-than.html">When the Predictions Are More Accurate Than the Response</a><p>A simulation of whether a classifier can improve on coarse labels when each article contains several topics.</p></li>
+        <li><a href="https://scweiss.blogspot.com/2016/01/sampling-arbitrary-data.html">Sampling Arbitrary Data</a><p>An experiment in generating data with quantile random forests and MCMC.</p></li>
+      </ul>
+    </section>
+
+    <section class="section section-tint" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="projects-title">Personal projects</h2>
+        </div>
+        <article class="project-feature" id="will-it-go-for">
+          <div class="project-copy">
+            <p class="eyebrow">Auction forecasting</p>
+            <h3><a href="https://willitgofor.com">Will It Go For?</a></h3>
+            <p>I built a tool to forecast where a Bring a Trailer auction might finish using historical auction data.</p>
+            <p>The project follows earlier experiments with forecasting <a href="https://scweiss.blogspot.com/2014/10/predicting-monthly-car-sales-residuals.html">monthly car sales</a> and modeling <a href="https://scweiss.blogspot.com/2013/05/what-cars-should-be-fasterslower-around.html">EVO lap times</a>. In both, the residuals were where things got interesting.</p>
+            <a class="button" href="https://willitgofor.com">Open the auction forecasts</a>
+          </div>
+          <div class="feature-photo project-photo">
+            <img src="assets/red-porsche.jpg" alt="A red Porsche 911 Cabriolet parked at a mountain turnout" width="768" height="1024" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <div class="project-layout">
+          <article class="card">
+            <h3><a href="https://scweiss.blogspot.com/2017/06/dynamic-networks-visualizing-arms_14.html">Dynamic Networks</a></h3>
+            <p>A network visualization that uses a Siamese model to show how arms trade relationships changed over time.</p>
+            <a class="secondary-link" href="https://github.com/samcarlos/Dynamic_Network">Project code</a>
+          </article>
+          <article class="card">
+            <h3><a href="https://github.com/samcarlos/pRotectionism">pRotectionism</a></h3>
+            <p>An R package that applies tariffs to fast functions and removes imported libraries. A small satire about trade policy.</p>
+            <a class="secondary-link" href="https://scweiss.blogspot.com/2024/06/protectionism-way-to-compete-in-2024.html">Read the announcement</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="history" aria-labelledby="history-title">
+      <div class="section-heading">
+        <h2 id="history-title">Air war &amp; military history</h2>
+        <p>What can sortie records, victory claims, and losses tell us about how the air war changed? The series follows the Luftwaffe and the Allied air forces across fronts and over time.</p>
+      </div>
+      <div class="feature-grid history-grid">
+        <article class="history-feature">
+          <div class="history-copy">
+            <p class="eyebrow">European air war · 1943–45</p>
+            <h3><a href="https://scweiss.blogspot.com/2023/08/blood-then-oil-techies-perspective-on.html">From Blood to Oil</a></h3>
+            <p>Using American and German aerial claims to trace the shift in the air war from 1943 to 1945. The essay looks at how the USAAF adapted its strategy and how uneven records complicate comparisons.</p>
+            <a class="secondary-link" href="https://github.com/samcarlos/luftwaffe_locations">Luftwaffe data and code</a>
+          </div>
+          <div class="feature-photo history-photo">
+            <img src="assets/wing-at-sunset.jpg" alt="A city at sunset seen from beneath an airplane wing" width="1024" height="768" loading="lazy" decoding="async">
+          </div>
+        </article>
+        <article class="card">
+          <h3><a href="https://scweiss.blogspot.com/2020/12/did-p-51-mustang-defeat-luftwaffe.html">Did the P-51 Mustang Defeat the Luftwaffe?</a></h3>
+          <p>A look at the Mustang’s role alongside changes in force strength, losses, and pressure on Germany across multiple fronts.</p>
+        </article>
+        <article class="card">
+          <h3>World War II maps &amp; analysis</h3>
+          <ul class="related-links">
+            <li><a href="https://scweiss.blogspot.com/2022/06/wip.html">Nazis, Data, and Planes: The Luftwaffe, 1939–1942</a></li>
+            <li><a href="https://scweiss.blogspot.com/2022/02/a-high-altitude-overview-of-european.html">A High Altitude Overview of the European Theater</a></li>
+            <li><a href="https://scweiss.blogspot.com/2022/07/blog-post.html">Luftwaffe Movement and Losses Infographic</a></li>
+            <li><a href="https://scweiss.blogspot.com/2022/06/visualizing-invasion-of-soviet-union.html">Mapping the Invasion of the Soviet Union</a></li>
+            <li><a href="https://scweiss.blogspot.com/2023/05/usaaf-claims-by-fighter-type-and.html">USAAF Claims by Fighter Type and Theater</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>World War I casualties</h3>
+          <p>Monthly casualty data across fronts and a model of how casualty ratios changed on the Western Front.</p>
+          <ul class="related-links">
+            <li><a href="https://scweiss.blogspot.com/2015/04/ww1-monthly-casualties-by-fronts-and.html">Monthly Casualties by Front and Belligerent</a></li>
+            <li><a href="https://scweiss.blogspot.com/2015/03/western-front-battle-exchange-rates.html">Western Front Battle Exchange Rates</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="research-title">Independent research</h2>
+          <p>Investigations using public records, text, and historical data.</p>
+        </div>
+        <article class="card election" id="election">
+          <h3>The Mueller report and the 2016 election</h3>
+          <ul class="feature-list">
+            <li>
+              <a href="https://scweiss.blogspot.com/2019/08/mueller-report-volume-1-network-analysis.html">Mueller Report Volume 1: Network Analysis</a>
+              <p>Name co-occurrence gave me a starting point for reading the report. I then mapped the contacts by hand and found nine mostly distinct groups.</p>
+            </li>
+            <li>
+              <a href="https://scweiss.blogspot.com/2019/10/did-russia-use-manaforts-polling-data.html">Did Russia Use Manafort’s Polling Data in 2016?</a>
+              <p>The released Facebook ads showed a shift toward targeting interests related to civil rights after the August 2 meeting. The timing alone gave weak evidence about whether the Internet Research Agency used the polling data.</p>
+            </li>
+            <li>
+              <a href="https://scweiss.blogspot.com/2019/12/what-were-ira-facebook-objectives-in.html">What Were the IRA’s Facebook Objectives?</a>
+              <p>I looked at whether recent ad performance predicted later placement. The pattern was consistent with seeking more clicks at lower cost.</p>
+            </li>
+            <li>
+              <a href="https://scweiss.blogspot.com/2020/01/hacking-facebook-targeted-ads.html">Hacking Facebook Targeted Ads</a>
+              <p>A short follow-up on what advertisers can learn from aggregated ad results.</p>
+            </li>
+          </ul>
+        </article>
+        <div class="feature-grid research-grid">
+          <article class="card">
+            <h3>Geopolitics &amp; networks</h3>
+            <p>Ways to visualize shifting relationships between countries and political groups.</p>
+            <ul class="related-links">
+              <li><a href="https://scweiss.blogspot.com/2014/07/mideast-graph-3-slate-middle-east.html">Mapping Friend and Enemy Relationships in the Middle East</a></li>
+              <li><a href="https://scweiss.blogspot.com/2014/01/economist-year-in-review-part-2.html">Grouping Countries and Topics in The Economist</a></li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Economics &amp; public data</h3>
+            <p>Experiments with economic indicators, prediction markets, and how the way data is recorded affects the story it tells.</p>
+            <ul class="related-links">
+              <li><a href="https://scweiss.blogspot.com/2016/06/economist-liquidity-index.html">The Economist Liquidity Index</a></li>
+              <li><a href="https://scweiss.blogspot.com/2020/11/predictit-vs-five-thirty-eight-can.html">PredictIt vs. FiveThirtyEight</a></li>
+              <li><a href="https://scweiss.blogspot.com/2018/04/how-much-has-bitcoin-made-society.html">Estimating Realized Bitcoin Gains</a></li>
+              <li><a href="https://scweiss.blogspot.com/2020/05/covid-death-rates-is-data-correct.html">COVID Deaths by Report Date vs. Date of Death</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="writing" aria-labelledby="writing-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="writing-title">Writing archive</h2>
+          <p>Browse posts from sweissblaug and Medium, including short notes, early drafts, and follow-ups.</p>
+        </div>
+        <div class="archive-controls" hidden>
+          <label for="archive-search">Search posts
+            <input id="archive-search" type="search" placeholder="Try “Manafort”, “uplift”, or “Luftwaffe”">
+          </label>
+          <label for="archive-topic">Topic
+            <select id="archive-topic"><option value="">All topics</option></select>
+          </label>
+          <label for="archive-source">Source
+            <select id="archive-source">
+              <option value="">All sources</option>
+              <option value="Blogger">sweissblaug (Blogger)</option>
+              <option value="Medium">Medium</option>
+            </select>
+          </label>
+        </div>
+        <p class="archive-count" id="archive-count" aria-live="polite"></p>
+        <div id="writing-archive"></div>
+        <noscript><p>Browse the original archives on <a href="https://scweiss.blogspot.com">sweissblaug</a> and <a href="https://medium.com/@samcarlos_14058">Medium</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section wrap about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <div>
+        <p>I’m a data scientist based in Los Angeles with over a decade of experience in machine learning and statistics. I’ve worked on experimentation and personalization, and more recently on machine learning for healthcare products. I started sweissblaug in 2012 as a place to work through questions I kept coming back to and share the data, methods, and code behind the answers.</p>
+        <ul class="related-links">
+          <li><a href="https://github.com/samcarlos">GitHub</a></li>
+          <li><a href="https://medium.com/@samcarlos_14058">Medium</a></li>
+          <li><a href="https://scweiss.blogspot.com">sweissblaug</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-credit">
+        <a class="wordmark" href="#top">Sam Weiss</a>
+        <span>Photography by Sam Weiss</span>
+      </div>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+  <script src="blogger-posts.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
