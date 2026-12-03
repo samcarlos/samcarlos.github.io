@@ -64,11 +64,6 @@
           <p>What changes because of a treatment, who responds to it, and what happens when an intervention moves several metrics at once?</p>
         </div>
         <div class="feature-grid causal-features">
-          <article class="card" id="ab-testing">
-            <p class="eyebrow">Building Ibotta · 2018</p>
-            <h3><a href="https://medium.com/building-ibotta/multiple-responses-in-a-b-testing-1f7db3346c66">Multiple Responses in A/B Testing</a></h3>
-            <p>Use past experiments to estimate how treatment effects on different metrics tend to move together. Those relationships form a Bayesian prior that can sharpen estimates in a new experiment.</p>
-          </article>
           <article class="card card-accent" id="mr-uplift">
             <p class="eyebrow">Open source · 2020</p>
             <h3><a href="https://medium.com/building-ibotta/the-mr-uplift-package-e9ac003ea493">MR-Uplift</a></h3>
@@ -78,8 +73,18 @@
               <li><a href="https://scweiss.blogspot.com/2020/06/the-mruplift-package-in-r-practitioners.html">Practitioner’s guide in R</a></li>
             </ul>
           </article>
+          <article class="card" id="causal-maternity-outreach">
+            <p class="eyebrow">AMIA 2026 · Maternity care outreach</p>
+            <h3>Personalizing maternity care messages</h3>
+            <p>In a retrospective study at Pomelo Care, we used language models to identify outreach strategies and doubly robust causal forests to estimate how their effects on patient messaging varied with patient context.</p>
+            <a class="secondary-link" href="#maternity-communication">Read the study in Health &amp; care delivery</a>
+          </article>
         </div>
         <ul class="feature-list">
+          <li id="ab-testing">
+            <a href="https://medium.com/building-ibotta/multiple-responses-in-a-b-testing-1f7db3346c66">Multiple Responses in A/B Testing</a>
+            <p>Use past experiments to estimate how treatment effects on different metrics tend to move together. Those relationships form a Bayesian prior that can sharpen estimates in a new experiment.</p>
+          </li>
           <li>
             <a href="https://medium.com/building-ibotta/erupt-expected-response-under-proposed-treatments-ff7dd45c84b4">ERUPT: Expected Response Under Proposed Treatments</a>
             <p>Estimate the outcome you’d expect if you deployed a proposed treatment assignment policy.</p>

@@ -181,6 +181,7 @@ h1 { margin-left: -.035em; font-size: clamp(3.5rem, 8vw, 7.8rem); letter-spacing
 .feature-list a { font-weight: 700; }
 .feature-list p { margin-top: .2rem; color: var(--muted); }
 #causal > .wrap > .feature-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.6rem; }
+#ab-testing { grid-column: 1 / -1; }
 
 .project-feature {
   display: grid;
