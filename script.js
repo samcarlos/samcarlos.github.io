@@ -64,9 +64,27 @@ const mediumPosts = [
   }
 ];
 
+const linkedInPosts = [
+  {
+    date: "2026-11-05",
+    title: "Patient-Context Models for Predicting Communication Effectiveness in Proactive Maternity Care",
+    url: "https://www.linkedin.com/posts/sam-weiss-aa746b40_communication-effectiveness-activity-7524180835340537856-2pOM",
+    topic: "Health & care delivery",
+    description: "An AMIA poster on using LLM-derived communication strategies and causal forests to study patient engagement."
+  },
+  {
+    date: "2026-05-21",
+    title: "Contrastive Trajectory Distillation: A Novel Method for Optimizing Large Language Model Embeddings in Maternal Health Prediction",
+    url: "https://www.linkedin.com/posts/sam-weiss-aa746b40_ispor-conference-poster-activity-7463360429893832704-HNne",
+    topic: "Health & care delivery",
+    description: "An ISPOR poster on using language model embeddings of diagnosis histories to predict maternal health risks."
+  }
+];
+
 const posts = [
   ...window.BLOGGER_POSTS.map((post) => ({ ...post, source: "Blogger" })),
-  ...mediumPosts.map((post) => ({ ...post, source: "Medium" }))
+  ...mediumPosts.map((post) => ({ ...post, source: "Medium" })),
+  ...linkedInPosts.map((post) => ({ ...post, source: "LinkedIn" }))
 ].sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 
 const search = document.querySelector("#archive-search");

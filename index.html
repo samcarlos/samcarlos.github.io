@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09182e">
-  <meta name="description" content="Sam Weiss writes about causal inference, experimentation, machine learning, and independent data projects.">
+  <meta name="description" content="Sam Weiss writes about causal inference, machine learning, maternal health research, and independent data projects.">
   <title>Sam Weiss | Data Science & Machine Learning</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,6 +17,7 @@
     <a class="wordmark" href="#top">Sam Weiss</a>
     <nav aria-label="Main navigation">
       <a href="#causal">Causal inference</a>
+      <a href="#health">Health</a>
       <a href="#ml">Machine learning</a>
       <a href="#projects">Projects</a>
       <a href="#history">Air war &amp; history</a>
@@ -99,7 +100,56 @@
       </div>
     </section>
 
-    <section class="section wrap section-rule" id="ml" aria-labelledby="ml-title">
+    <section class="section section-tint" id="health" aria-labelledby="health-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2 id="health-title">Health &amp; care delivery</h2>
+          <p>Research at Pomelo Care on predicting maternal health risks and understanding how patients respond to outreach between visits.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="card health-study" id="maternal-risk">
+            <p class="eyebrow">ISPOR 2026 · Maternal risk prediction</p>
+            <h3>Contrastive Trajectory Distillation</h3>
+            <p>We used language models to turn longitudinal diagnosis histories into embeddings. We optimized the prompts so forecasts from early records better matched later outcomes from the same episode. In 3,000 maternity episodes, CatBoost models using these embeddings predicted preeclampsia and hypertension more accurately than models using standard ICD-10 features.</p>
+            <dl class="study-results">
+              <div>
+                <dt>Preeclampsia AUROC</dt>
+                <dd>0.581 → 0.673</dd>
+              </div>
+              <div>
+                <dt>Hypertension spectrum AUROC</dt>
+                <dd>0.657 → 0.727</dd>
+              </div>
+            </dl>
+            <ul class="study-links">
+              <li><a href="https://www.ispor.org/conferences-education/conferences/past-conferences/ispor-2026/program/program/presentation/ispor-2026/poster-session-2-4/contrastive-trajectory-distillation-a-novel-method-for-optimizing-large-language-model-embeddings-in-maternal-health-prediction">ISPOR abstract</a></li>
+              <li><a href="https://www.linkedin.com/posts/sam-weiss-aa746b40_ispor-conference-poster-activity-7463360429893832704-HNne">ISPOR poster on LinkedIn</a></li>
+            </ul>
+          </article>
+          <article class="card health-study" id="maternity-communication">
+            <p class="eyebrow">AMIA 2026 · Maternity care outreach</p>
+            <h3>Personalizing maternity care messages</h3>
+            <p>We used language models to identify 82 communication strategies in historical maternity care chats. Then we used doubly robust causal forests to estimate how each strategy might affect patient messaging over the next 72 hours. Recent conversation history was the strongest signal for how responses varied.</p>
+            <dl class="study-results">
+              <div>
+                <dt>Patient contexts analyzed</dt>
+                <dd>56,290</dd>
+              </div>
+              <div>
+                <dt>Estimated lift in near-term response</dt>
+                <dd>3–5%</dd>
+              </div>
+            </dl>
+            <p class="study-note">The lift comes from a retrospective proof of concept and awaits prospective validation.</p>
+            <ul class="study-links">
+              <li><a href="https://www.linkedin.com/posts/sam-weiss-aa746b40_communication-effectiveness-activity-7524180835340537856-2pOM">AMIA poster on LinkedIn</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="ml" aria-labelledby="ml-title">
       <div class="section-heading">
         <h2 id="ml-title">Machine learning &amp; statistics</h2>
         <p>Notes on labeling data, retrieving documents, and understanding what fitted models learn.</p>
@@ -250,7 +300,7 @@
       <div class="wrap">
         <div class="section-heading">
           <h2 id="writing-title">Writing archive</h2>
-          <p>Browse posts from sweissblaug and Medium, including short notes, early drafts, and follow-ups.</p>
+          <p>Browse posts from sweissblaug, Medium, and LinkedIn, including short notes, early drafts, and follow-ups.</p>
         </div>
         <div class="archive-controls" hidden>
           <label for="archive-search">Search posts
@@ -264,12 +314,13 @@
               <option value="">All sources</option>
               <option value="Blogger">sweissblaug (Blogger)</option>
               <option value="Medium">Medium</option>
+              <option value="LinkedIn">LinkedIn</option>
             </select>
           </label>
         </div>
         <p class="archive-count" id="archive-count" aria-live="polite"></p>
         <div id="writing-archive"></div>
-        <noscript><p>Browse the original archives on <a href="https://scweiss.blogspot.com">sweissblaug</a> and <a href="https://medium.com/@samcarlos_14058">Medium</a>.</p></noscript>
+        <noscript><p>Browse the original archives on <a href="https://scweiss.blogspot.com">sweissblaug</a>, <a href="https://medium.com/@samcarlos_14058">Medium</a>, and <a href="https://www.linkedin.com/in/sam-weiss-aa746b40/">LinkedIn</a>.</p></noscript>
       </div>
     </section>
 
